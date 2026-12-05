@@ -1,0 +1,20 @@
+{
+  "name": "zenrows",
+  "package": "zenrows",
+  "version": "1.0.0",
+  "title": "مكتبة zenrows — مكتبة zenrows للغة APL للغة APL",
+  "description": "مكتبة zenrows للغة APL. كلمات عربية للغة APL تلف حزمة zenrows.",
+  "entry": "zenrows_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zenrows"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zenrows"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zenrows"
+}
